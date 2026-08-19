@@ -1,0 +1,12 @@
+{
+  "orders_analyzed": 2600,
+  "completed_orders": 2400,
+  "total_net_revenue": 3821386.18,
+  "average_order_value": 1592.24,
+  "purchasing_customers": 424,
+  "repeat_customer_rate_pct": 84.67,
+  "top_revenue_category": "Electronics",
+  "highest_value_acquisition_channel": "Marketplace",
+  "champion_customers": 95,
+  "at_risk_customers": 34
+}
